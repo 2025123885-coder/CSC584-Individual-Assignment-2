@@ -24,14 +24,36 @@ A web-based Student Profile Management System developed using Java EE (**HTML Fo
 
 ## Screenshots of the System
 
-### 1. Add New Profile Page (`index.html`)
-![Add New Profile](screenshots/add-profile.png)
+### 1. Student Profile Registration (Insert)
+**Filled Registration Form (`index.html`)**
+![Filled Registration Form](screenshots/Screenshot%202026-11-30%20171057.png)
 
-### 2. Profile Submission Confirmation (`profile.jsp`)
-![Profile Confirmation](screenshots/profile-confirmation.png)
+**Profile Confirmation Page (`profile.jsp`)**
+![Displayed Student Profile](screenshots/Screenshot%202026-11-30%20171300.png)
 
-### 3. View All Profiles, Search & Filter (`viewProfiles.jsp`)
-![View All Profiles](screenshots/view-profiles.png)
+---
 
-### 4. Edit Profile Feature (`viewProfiles.jsp`)
-![Edit Profile](screenshots/edit-profile.png)
+### 2. Edit Student Profile (Option B)
+**Before Update – Initial Profile Directory (`viewProfiles.jsp`)**
+![Before Profile Update](screenshots/Screenshot%202026-11-30%20171341.png)
+
+**Inline Edit Form (Read-Only Student ID & Updated Hobbies)**
+![Edit Profile Form](screenshots/Screenshot%202026-11-30%20171641.png)
+
+**After Update – Updated Profile Directory (`viewProfiles.jsp`)**
+![After Profile Update](screenshots/Screenshot%202026-11-30%20172109.png)
+
+---
+
+### 3. Search & Filter Profiles (Option A & Option D)
+**Filtered Results by Student ID, Programme, and Hobbies**
+![Search and Filter Results](screenshots/Screenshot%202026-11-30%20172429_2.png)
+
+---
+
+### 4. Delete Student Profile (Option C)
+**Before Delete – JavaScript Confirmation Dialog**
+![Delete Confirmation Dialog](screenshots/Screenshot%202026-11-30%20172453.png)
+
+**After Delete – Empty Table State (`No student profiles found.`)**
+![After Profile Deletion](screenshots/Screenshot%202026-11-30%20172521.png)
