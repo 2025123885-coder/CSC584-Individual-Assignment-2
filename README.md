@@ -65,10 +65,3 @@ A web-based Student Profile Management System developed using Java EE (**HTML Fo
 ![After Profile Deletion](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 172521.png>)
 
 ---
-
-### 4. Delete Student Profile (Option C)
-**Before Delete – JavaScript Confirmation Dialog**
-![Delete Confirmation Dialog](<screenshots/Screenshot 2026-11-30 172453.png>)
-
-**After Delete – Empty Table State (`No student profiles found.`)**
-![After Profile Deletion](<screenshots/Screenshot 2026-11-30 172521.png>)
