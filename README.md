@@ -26,42 +26,40 @@ A web-based Student Profile Management System developed using Java EE (**HTML Fo
 
 ### 1. Student Profile Registration (Insert)
 **Before Filling – Empty Registration Form (`index.html`)**
-![Empty Registration Form](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 170414.png>)
+![Empty Registration Form](<PersonalProfileApp/Screenshot Ouput/Screenshot 2026-11-30 170414.png>)
 
 **Filled Registration Form (`index.html`)**
-![Filled Registration Form](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 171057.png>)
+![Filled Registration Form](<PersonalProfileApp/Screenshot Ouput/Screenshot 2026-11-30 171057.png>)
 
 **Profile Confirmation Page (`profile.jsp`)**
-![Displayed Student Profile](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 171300.png>)
+![Displayed Student Profile](<PersonalProfileApp/Screenshot Ouput/Screenshot 2026-11-30 171300.png>)
 
 ---
 
 ### 2. Edit Student Profile (Option B)
 **Before Update – Initial Profile Directory (`viewProfiles.jsp`)**
-![Before Profile Update](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 171341.png>)
+![Before Profile Update](<PersonalProfileApp/Screenshot Ouput/Screenshot 2026-11-30 171341.png>)
 
 **Inline Edit Form (Read-Only Student ID & Updated Hobbies)**
-![Edit Profile Form](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 171641.png>)
+![Edit Profile Form](<PersonalProfileApp/Screenshot Ouput/Screenshot 2026-11-30 171641.png>)
 
 **After Update – Updated Profile Directory (`viewProfiles.jsp`)**
-![After Profile Update](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 172333.png>)
+![After Profile Update](<PersonalProfileApp/Screenshot Ouput/Screenshot 2026-11-30 172333.png>)
 
 ---
 
 ### 3. Search & Filter Profiles (Option A & Option D)
 **All Student Profiles – After Adding New Record (`viewProfiles.jsp`)**
-![All Student Profiles After Adding New Data](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 172109.png>)
+![All Student Profiles After Adding New Data](<PersonalProfileApp/Screenshot Ouput/Screenshot 2026-11-30 172109.png>)
 
 **Filtered Results by Student ID, Programme, and Hobbies**
-![Search and Filter Results](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 172429.png>)
+![Search and Filter Results](<PersonalProfileApp/Screenshot Ouput/Screenshot 2026-11-30 172429.png>)
 
 ---
 
 ### 4. Delete Student Profile (Option C)
 **Before Delete – JavaScript Confirmation Dialog**
-![Delete Confirmation Dialog](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 172453.png>)
+![Delete Confirmation Dialog](<PersonalProfileApp/Screenshot Ouput/Screenshot 2026-11-30 172453.png>)
 
 **After Delete – Empty Table State (`No student profiles found.`)**
-![After Profile Deletion](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 172521.png>)
-
----
+![After Profile Deletion](<PersonalProfileApp/Screenshot Ouput/Screenshot 2026-11-30 172521.png>)
