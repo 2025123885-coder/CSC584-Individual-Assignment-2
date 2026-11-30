@@ -1,4 +1,4 @@
-t# CSC584-Individual-Assignment-2
+# CSC584-Individual-Assignment-2
 
 - **Student Name:** NOOR NADHIRAH BINTI MOHD YUSOFF
 - **Student ID:** 2025123885
