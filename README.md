@@ -24,9 +24,10 @@ A web-based Student Profile Management System developed using Java EE (**HTML Fo
 
 ## Screenshots of the System
 
-## Screenshots of the System
-
 ### 1. Student Profile Registration (Insert)
+**Before Filling – Empty Registration Form (`index.html`)**
+![Empty Registration Form](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 170414.png>)
+
 **Filled Registration Form (`index.html`)**
 ![Filled Registration Form](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 171057.png>)
 
