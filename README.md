@@ -1,4 +1,4 @@
-# CSC584-Individual-Assignment-2
+t# CSC584-Individual-Assignment-2
 
 - **Student Name:** NOOR NADHIRAH BINTI MOHD YUSOFF
 - **Student ID:** 2025123885
@@ -59,7 +59,7 @@ A web-based Student Profile Management System developed using Java EE (**HTML Fo
 
 ### 4. Delete Student Profile (Option C)
 **Before Delete – JavaScript Confirmation Dialog**
-![Delete Confirmation Dialog](<PersonalProfileApp/Screenshot Ouput/Screenshot 2026-11-30 172453.png>)
+![Delete Confirmation Dialog](<PersonalProfileApp/Screenshot Output/Screenshot 2026-11-30 172453.png>)
 
 **After Delete – Empty Table State (`No student profiles found.`)**
-![After Profile Deletion](<PersonalProfileApp/Screenshot Ouput/Screenshot 2026-11-30 172521.png>)
+![After Profile Deletion](<PersonalProfileApp/Screenshot Output/Screenshot 2026-11-30 172521.png>)
