@@ -14,7 +14,7 @@ A web-based Student Profile Management System developed using Java EE (**HTML Fo
 - **Setup Script:** Refer to `database.sql` in this repository.
 
 ## List of Implemented Features
-- **Add New Profile (`index.html` & `profileServlet.java`):** Registers student information with HTML5 form validation (enforcing an exact 10-digit numeric Student ID) and stores records into Java DB via JDBC `PreparedStatement`.
+- **Add New Profile (`index.html` & `profileServlet.java`):** Registers student information with HTML form validation (enforcing an exact 10-digit numeric Student ID) and stores records into Java DB via JDBC `PreparedStatement`.
 - **Profile Confirmation (`profile.jsp`):** Displays the submitted student profile details immediately after saving to the database.
 - **View All Profiles (`viewProfiles.jsp`):** Retrieves and displays all student records from `StudentProfilesDB` in a clean, styled HTML table.
 - **Option A – Search Profile:** Searches student records dynamically by **Student ID** or **Full Name**.
