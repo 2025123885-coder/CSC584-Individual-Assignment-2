@@ -11,7 +11,7 @@ A web-based Student Profile Management System developed using Java EE (**HTML Fo
 - **Table Name:** `PROFILE`
 - **Connection URL:** `jdbc:derby://localhost:1527/StudentProfilesDB`
 - **Username & Password:** None (Default `APP` schema)
-- **Setup Script:** Refer to [`database.sql`] in this repository.
+- **Setup Script:** Refer to `database.sql` in this repository.
 
 ## List of Implemented Features
 - **Add New Profile (`index.html` & `profileServlet.java`):** Registers student information with HTML5 form validation (enforcing an exact 10-digit numeric Student ID) and stores records into Java DB via JDBC `PreparedStatement`.
