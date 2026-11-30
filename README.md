@@ -44,7 +44,7 @@ A web-based Student Profile Management System developed using Java EE (**HTML Fo
 ![Edit Profile Form](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 171641.png>)
 
 **After Update – Updated Profile Directory (`viewProfiles.jsp`)**
-![After Profile Update](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 172109.png>)
+![After Profile Update](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 172333.png>)
 
 ---
 
