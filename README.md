@@ -49,8 +49,8 @@ A web-based Student Profile Management System developed using Java EE (**HTML Fo
 ---
 
 ### 3. Search & Filter Profiles (Option A & Option D)
-**Filtered Results by Student ID, Programme, and Hobbies**
-![Search and Filter Results](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 172429.png>)
+**All Student Profiles – After Adding New Record (`viewProfiles.jsp`)**
+![All Student Profiles After Adding New Data](<PersonalProfileApp/SS OUTPUT (NAD)/Screenshot 2026-11-30 172109.png>)
 
 ---
 
